@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f8fa;
+    color: #333;
+    margin: 20px;
+}
+
+h2 {
+    color: #004aad;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+}
+
+input, textarea {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+input[type="submit"] {
+    background-color: #004aad;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
